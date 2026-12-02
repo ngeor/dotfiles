@@ -16,6 +16,11 @@ export PATH=$(brew --prefix ruby)/bin:$(brew --prefix)/lib/ruby/gems/4.0.0/bin:$
 # Add Rust to path
 export PATH=$(brew --prefix rustup)/bin:$PATH
 
+# Add nodeJS to path
+export PATH=$(brew --prefix node@24)/bin:$PATH
+export LDFLAGS=-L/opt/homebrew/opt/node@24/lib
+export CPPFLAGS=-I/opt/homebrew/opt/node@24/include
+
 # Add my dotfiles/bin to path
 export PATH=$HOME/Projects/github/dotfiles/bin:$PATH
 
